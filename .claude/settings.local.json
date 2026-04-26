@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker run *)",
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(uv run *)",
+      "Bash(uv remove *)",
+      "Bash(docker-compose up *)",
+      "Bash(docker compose *)"
+    ]
+  }
+}
