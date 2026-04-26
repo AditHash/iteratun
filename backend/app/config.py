@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     SECRET_KEY: str = ""
     ALLOWED_ORIGINS: list[str] = ["http://localhost:5173"]
 
-    DATABASE_URL: str
+    DATABASE_URL: str  # use postgresql+asyncpg:// for the app, Alembic derives sync URL automatically
     REDIS_URL: str
     REDIS_PASSWORD: str = ""
 

@@ -11,7 +11,13 @@
       "Bash(uv run *)",
       "Bash(uv remove *)",
       "Bash(docker-compose up *)",
-      "Bash(docker compose *)"
+      "Bash(docker compose *)",
+      "Bash(git commit -m ' *)",
+      "Bash(curl -s http://localhost:8000/health)",
+      "Bash(uv pip *)",
+      "Bash(rm -rf .venv)",
+      "Bash(uv sync *)",
+      "PowerShell(Stop-Process *)"
     ]
   }
 }
